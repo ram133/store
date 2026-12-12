@@ -3,7 +3,8 @@
 Practical digital products: data packs, templates, prompt collections, and checklists.
 
 **Live storefront:** https://ram133.github.io/store/  
-**Google Drive STORE:** https://drive.google.com/drive/folders/18ZR0MKk_h_8R-wMB4oHZXhjDaR-9VTtM
+**Google Drive STORE:** https://drive.google.com/drive/folders/18ZR0MKk_h_8R-wMB4oHZXhjDaR-9VTtM  
+**Master hub:** [Digital Factory](https://github.com/ram133/digital_factory)
 
 ---
 
@@ -13,9 +14,9 @@ Practical digital products: data packs, templates, prompt collections, and check
 |--------|---------|
 | **Phone / Signal** | +1 (671) 685-9138 · +1 (671) 456-6963 |
 | **Email** | 3659745@gmail.com · crh2509@icloud.com · crh2123@icloud.com |
-| **Website** | [ray.services](https://ray.services) |
+| **Website** | [ray.services](https://www.ray.services) |
 | **PayPal** | crh2123@icloud.com or crh2509@icloud.com |
-| **Cash App / Stripe** | Via [ray.services](https://ray.services) |
+| **GitHub Sponsors** | [sponsors/ram133](https://github.com/sponsors/ram133) |
 | **Live 1-on-1** | $1/min — product systems, data, AI automation |
 
 All payments go directly to Ray.
@@ -38,5 +39,8 @@ All payments go directly to Ray.
 Free samples are available in the [`STORE`](STORE/) folder of this repository and in the matching Google Drive folder.
 
 ---
+
+**Want custom data packs, white-labeled templates, or a full sales system built?**  
+→ [services](https://github.com/ram133/services) or open a Service Request on [Digital Factory](https://github.com/ram133/digital_factory)
 
 **Star the repo** if you want updates on new digital products.
