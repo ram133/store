@@ -13,9 +13,9 @@ Practical digital products: data packs, templates, prompt collections, and check
 | Method | Details |
 |--------|---------|
 | **Phone / Signal** | +1 (671) 685-9138 · +1 (671) 456-6963 |
-| **Email** | 3659745@gmail.com · crh2509@icloud.com · crh2123@icloud.com |
+| **Email** | 3659745@gmail.com · crh2509@icloud.com · crh2509@icloud.com |
 | **Website** | [ray.services](https://www.ray.services) |
-| **PayPal** | crh2123@icloud.com or crh2509@icloud.com |
+| **PayPal** | crh2509@icloud.com or crh2509@icloud.com |
 | **GitHub Sponsors** | [sponsors/ram133](https://github.com/sponsors/ram133) |
 | **Live 1-on-1** | $1/min — product systems, data, AI automation |
 
